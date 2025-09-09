@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: cursive;
+}
+
+
+
+.title {
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  margin: 10px;
+  padding: 5vh;
+  width: 90%;
+  height: fit-content;
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-image: url("images/banner-bg.jpg");
+}
+
+.title h2 {
+  font-size: 3vw;
+  margin-bottom: 1vh;
+}
+
+.title h1 {
+  font-size: 4vw;
+  font-weight: bold;
+}
+
+.title h1 span {
+  color: #ff007f;
+  animation: typing 4s forwards
+}
+
+.title button {
+  margin-top: 2vh;
+  background: #171516;
+  border: none;
+  padding: 1.5vh 3vw;
+  color: rgb(224, 209, 209);
+  font-size: 2.5vw;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.title button:hover {
+  background-color: #b6446a;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+  padding: 5vh 2vw;
+
+}
+
+h3 {
+  color: rgb(236, 230, 230);
+  text-align: start;
+}
+
+p {
+  text-align: start;
+  color: rgb(145, 148, 150);
+}
+
+.fa-star {
+  color: yellow;
+  position: relative;
+  left: 100px;
+   bottom: 40px;
+   font-size: 13px;
+}
+
+.fa-download {
+  color: #ff4081;
+  position: relative;
+  left: 50px;
+  bottom: 20px;
+  font-size: 12px;
+
+}
+
+h2 {
+  font-size: 3vw;
+  color: aliceblue;
+ 
+
+}
+
+h2 span {
+  color: #d62a63;
+  font-weight: bold;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2vh;
+}
+
+.game-card {
+  background: #3b3939fb;
+  padding: 2vh;
+  border-radius: 10px;
+  text-align: center;
+  transition:  0.5s;
+}
+.game-card:hover {
+  transform: scale(1.05);
+  background-color: aliceblue;
+}
+
+
+.game-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.game-card:hover {
+  background-color: #726c6c;
+}
+
+.btn {
+  background: #db6f96;
+  color: rgb(1, 1, 1);
+  padding: 2vh 4vw;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  margin: 2vh auto;
+}
+
+.btn:hover {
+  background-color: rgb(245, 235, 235);
+}
+
+:root {
+  background-color: #000000;
+}
+
+.library {
+  width: 100%;
+  padding: 5vh;
+  border-radius: 10px;
+}
+
+.Gaming {
+  margin-top: 2vh;
+}
+
+.item {
+display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  background: #201d1d;
+  padding: 10px;
+  margin-bottom: 1vh;
+  border-radius: 10px;
+  margin: 5px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  height: fit-content;
+}.item p{
+
+        margin: 6px 0px;
+}
+.item div.text{
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    width: 70%;
+    margin: auto;
+}
+
+.item img {
+  width: 10vw;
+  min-width: 80px;
+  border-radius: 10px;
+  margin-right: 1vw;
+}
+
+.info {
+  flex-grow: 1;
+}
+
+.downloaded {
+  background: rgb(61, 57, 57);
+  color: aliceblue;
+  border-radius: 20px;
+  border: 1px solid rgb(244, 236, 236);
+  margin: 0 !important;
+}
+
+.downloaded:hover {
+  background-color: #ff007f;
+}
+
+
+@media(max-width:800px) {
+  .title {
+    height: 30vh;
+    width: 95%;
+    padding: 3vh;
+  }
+  .title h2 {
+        font-size: 23px;
+  }
+  .title h1 {
+  font-size: 28px;
+  }
+  .title button {
+font-size: 18px;
+  padding: 12px 12px;
+  }
+  .games-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .game-card {
+    padding: 1vh;
+  }
+  .item img {
+    width: 20vw;
+  }
+}
+@media(max-width:580px){
+
+
+}
+@media only screen and (max-width: 480px) {
+.title {
+    height: 33vh;
+      padding: 5vh 0vh;
+  }
+}
+
+@media(max-width:700px){
+.itemsBox {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .game-banner{
+    flex-direction: column;
+  }
+  .item{
+    width: 100%;
+  }
+}
+
+.itemsBox{
+display: flex;
+  /* flex-wrap: wrap; */
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+  .white{
+    text-decoration: underline;
+    color: aliceblue;
+  }
+  .anonymous{
+
+
+    padding: 0.625rem;
+    font-size: 8rem;
+    font-weight: bold;
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+  
+    animation: typing 3s forwards; 
+  }
+
+  
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 40%;
+  }
+}
